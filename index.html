@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, Jayasri ❤️ My Love, My Wife</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Floating Ambient Canvas for Hearts & Confetti -->
+  <canvas id="celebrationCanvas"></canvas>
+
+  <!-- Music / Ambient Chime Toggle -->
+  <button id="musicBtn" class="music-btn" title="Play Birthday Melody">
+    <span class="music-icon">♪</span>
+    <span class="music-text">Play Birthday Tune</span>
+  </button>
+
+  <!-- Slide Progress Indicator -->
+  <div class="progress-dots" id="progressDots" aria-label="Presentation Navigation"></div>
+
+  <!-- Presentation Container -->
+  <main class="presentation" id="presentation">
+
+    <!-- SLIDE 1: Hero Welcome -->
+    <section class="slide active" data-title="Happy Birthday Jayasri">
+      <div class="slide-inner hero-inner">
+        <div class="hero-badge-photo">
+          <img src="assets/couple-ninaikkaliyae.png" alt="Us Together - Ninaikkaliyae" />
+        </div>
+        <p class="eyebrow">To My Best Friend, My Love, My Wife</p>
+        <h1 class="hero-title">Happy Birthday,<br><span class="accent-script">Jayasri</span> ❤️</h1>
+        <p class="hero-subtitle">
+          From the quiet introvert in college who stole my heart on a bus ride, to the woman who became my whole life—today I celebrate the day the world was blessed with you.
+        </p>
+        <div class="cta-group">
+          <button class="btn-primary" onclick="nextSlide()">Relive Our Story ✨</button>
+        </div>
+        <p class="hint-text">Use arrow keys, swipe, or click the button to begin</p>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: Our Real Love Story Timeline -->
+    <section class="slide" data-title="Our Love Story">
+      <div class="slide-inner story-slide">
+        <span class="chapter-tag">Chapter I — How Destiny Wrote Us</span>
+        <h2 class="section-title">From College Nights to Forever</h2>
+        <p class="section-desc">Every single step that brought you into my life forever</p>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot">1</div>
+            <div class="timeline-content">
+              <h3>The Quiet Introvert in Final Year</h3>
+              <p>You were Dharsha’s close friend in college—soft-spoken, shy, and an introvert who kept to her own quiet world. Yet somehow, in our final year, you started talking to me, and those simple conversations became the best part of my days.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot">2</div>
+            <div class="timeline-content">
+              <h3>Late-Night Talks &amp; A Bus Ride I’ll Never Forget</h3>
+              <p>Every single night in college, our voices kept each other company. And then came that one unforgettable bus journey together—when I held your hand for just a few minutes, and in that quiet touch, my heart already knew you were the one.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot">3</div>
+            <div class="timeline-content">
+              <h3>Madurai to Chennai — Miles Apart, Closer Than Ever</h3>
+              <p>College ended. Work took me to Madurai and took you to Chennai, yet distance couldn't touch what we had. Not a single night passed without our calls bridging the miles between us.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item highlight-milestone">
+            <div class="timeline-dot">❤</div>
+            <div class="timeline-content">
+              <h3>"Do You Love Me?" — "Yes."</h3>
+              <p>One night, you asked me softly if I loved you because you felt it in your heart. I didn't hesitate for a second—I simply said <strong>"Yes."</strong> That one word began our forever, Jayasri. From that moment till today, you are the only one in my entire life.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 3: Interactive Love Letter -->
+    <section class="slide" data-title="Love Letter">
+      <div class="slide-inner">
+        <span class="chapter-tag">Chapter II — Straight From My Soul</span>
+        <h2 class="section-title">A Birthday Letter for My Wife</h2>
+
+        <div class="envelope-wrapper" id="envelopeWrapper">
+          <div class="envelope-card" id="envelopeCard">
+            <div class="envelope-front" onclick="toggleLetter()">
+              <div class="wax-seal">❤</div>
+              <p class="envelope-label">Tap the wax seal, Jayasri, to open my heart</p>
+            </div>
+            <div class="letter-paper">
+              <p class="letter-greeting">My Dearest Jayasri,</p>
+              <p class="letter-body">
+                When I look back at that shy girl from final year who barely spoke to anyone, I still smile thinking about how lucky I am that you chose to let me into your world. Those few minutes holding your hand on the bus, and those endless Madurai–Chennai night calls, are still my favorite chapters of life.
+              </p>
+              <p class="letter-body">
+                Saying <em>"Yes"</em> when you asked if I loved you was the easiest and truest thing I have ever done. Today, calling you my wife is my greatest pride. You are my calm in every storm, my favorite late-night voice, and the center of my whole life.
+              </p>
+              <p class="letter-body">
+                Happy Birthday, my love. May your smile always shine just like it does in every photo I treasure of you.
+              </p>
+              <p class="letter-sign">Forever &amp; always yours,<br><strong>Your Husband ❤️</strong></p>
+              <button class="btn-text" onclick="toggleLetter()">Fold Letter</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 4: Photo Gallery of Jayasri & Our Memories -->
+    <section class="slide" data-title="Treasured Photos">
+      <div class="slide-inner">
+        <span class="chapter-tag">Chapter III — Every Shade of You</span>
+        <h2 class="section-title">Moments &amp; Smiles I Treasure</h2>
+        <p class="section-desc">Tap any photograph to read the memory behind it</p>
+
+        <div class="memory-grid">
+          <article class="polaroid" onclick="openMemoryModal(0)">
+            <div class="polaroid-img">
+              <img src="assets/couple-ninaikkaliyae.png" alt="Ninaikkaliyae - Us Together" />
+            </div>
+            <p class="polaroid-caption">Ninaikkaliyae... Where It Started</p>
+          </article>
+
+          <article class="polaroid" onclick="openMemoryModal(1)">
+            <div class="polaroid-img">
+              <img src="assets/jayasri-traditional.png" alt="Jayasri in Traditional Green Saree" />
+            </div>
+            <p class="polaroid-caption">Grace Beyond Words</p>
+          </article>
+
+          <article class="polaroid" onclick="openMemoryModal(2)">
+            <div class="polaroid-img">
+              <img src="assets/jayasri-beach.png" alt="Jayasri by the Chennai Beach" />
+            </div>
+            <p class="polaroid-caption">Ocean Breeze &amp; Your Smile</p>
+          </article>
+
+          <article class="polaroid" onclick="openMemoryModal(3)">
+            <div class="polaroid-img">
+              <img src="assets/jayasri-temple.png" alt="Blessings at the Temple" />
+            </div>
+            <p class="polaroid-caption">Prayers &amp; Blessings Together</p>
+          </article>
+
+          <article class="polaroid" onclick="openMemoryModal(4)">
+            <div class="polaroid-img">
+              <img src="assets/jayasri-smile.png" alt="Candid Natural Smile" />
+            </div>
+            <p class="polaroid-caption">My Favorite Everyday View</p>
+          </article>
+
+          <article class="polaroid" onclick="openMemoryModal(5)">
+            <div class="polaroid-img">
+              <img src="assets/jayasri-park.png" alt="Sweet Outing Memory" />
+            </div>
+            <p class="polaroid-caption">Simple Days, Pure Happiness</p>
+          </article>
+
+          <article class="polaroid" onclick="openMemoryModal(6)">
+            <div class="polaroid-img">
+              <img src="assets/jayasri-butterfly.png" alt="Butterfly Top Selfie" />
+            </div>
+            <p class="polaroid-caption">Softness &amp; Warmth</p>
+          </article>
+
+          <article class="polaroid" onclick="openMemoryModal(7)">
+            <div class="polaroid-img">
+              <img src="assets/jayasri-night-call.png" alt="Late Night Video Call" />
+            </div>
+            <p class="polaroid-caption">9:53 PM — Our Nightly Ritual</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 5: Special Video Memory & Reasons I Love You -->
+    <section class="slide" data-title="Our Special Clip">
+      <div class="slide-inner">
+        <span class="chapter-tag">Chapter IV — Living Memories</span>
+        <h2 class="section-title">Why You Are My Whole Life</h2>
+        <p class="section-desc">Tap the cards below or play our special memory clip</p>
+
+        <div class="video-reasons-layout">
+          <div class="video-frame">
+            <video controls playsinline poster="assets/jayasri-traditional.png">
+              <source src="assets/our-memory-video.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+            <p class="video-caption">A cherished moment of you ❤️</p>
+          </div>
+
+          <div class="reasons-grid compact-reasons">
+            <div class="flip-card" onclick="this.classList.toggle('flipped')">
+              <div class="flip-card-inner">
+                <div class="flip-front">
+                  <span class="reason-num">01</span>
+                  <p>That Bus Ride</p>
+                </div>
+                <div class="flip-back">
+                  <p>Holding your hand for just a few minutes on that bus gave me a lifetime of certainty that I never wanted to let go.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flip-card" onclick="this.classList.toggle('flipped')">
+              <div class="flip-card-inner">
+                <div class="flip-front">
+                  <span class="reason-num">02</span>
+                  <p>Daily Night Calls</p>
+                </div>
+                <div class="flip-back">
+                  <p>Whether in college or across Madurai and Chennai, hearing your voice every night became my favorite habit.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flip-card" onclick="this.classList.toggle('flipped')">
+              <div class="flip-card-inner">
+                <div class="flip-front">
+                  <span class="reason-num">03</span>
+                  <p>Your Introvert Heart</p>
+                </div>
+                <div class="flip-back">
+                  <p>You keep your heart guarded from the world, yet you trusted me with all of it. Being your safe place is my greatest honor.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flip-card" onclick="this.classList.toggle('flipped')">
+              <div class="flip-card-inner">
+                <div class="flip-front">
+                  <span class="reason-num">04</span>
+                  <p>My Forever Wife</p>
+                </div>
+                <div class="flip-back">
+                  <p>From "Is it true you love me?" to building our life together—till my last breath, you are the only one in my life.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 6: Interactive Birthday Cake & Make a Wish -->
+    <section class="slide" data-title="Make a Wish">
+      <div class="slide-inner cake-slide">
+        <span class="chapter-tag">Chapter V — Celebrate You</span>
+        <h2 class="section-title">Make a Birthday Wish, Jayasri</h2>
+        <p class="section-desc" id="wishInstruction">Tap the candle flame to blow it out and unlock your birthday surprise!</p>
+
+        <div class="cake-container" onclick="blowOutCandle()" role="button" tabindex="0" aria-label="Blow out birthday candle">
+          <div class="candle">
+            <div class="flame" id="candleFlame"></div>
+            <div class="wick"></div>
+          </div>
+          <div class="cake-top"></div>
+          <div class="cake-middle"></div>
+          <div class="cake-bottom"></div>
+          <div class="cake-plate"></div>
+        </div>
+
+        <div class="gift-reveal hidden" id="giftReveal">
+          <h3>🎉 Happy Birthday, My Dear Wife Jayasri! 🎉</h3>
+          <p class="voucher-box">
+            <strong>My Promise &amp; Birthday Gift To You:</strong><br>
+            A lifetime of holding your hand just like on that bus, endless late-night talks, and a special birthday surprise waiting for you today! ❤️
+          </p>
+          <button class="btn-primary" onclick="launchConfettiBurst()">Shower More Love ✨</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Navigation Footer -->
+  <footer class="nav-controls">
+    <button class="nav-arrow" id="prevBtn" onclick="prevSlide()" aria-label="Previous Slide">← Previous</button>
+    <span class="slide-counter" id="slideCounter">1 / 6</span>
+    <button class="nav-arrow" id="nextBtn" onclick="nextSlide()" aria-label="Next Slide">Next →</button>
+  </footer>
+
+  <!-- Lightbox Modal for Memories -->
+  <div class="modal-backdrop hidden" id="memoryModal" onclick="closeMemoryModal(event)">
+    <div class="modal-card">
+      <button class="modal-close" onclick="closeMemoryModal(event, true)">×</button>
+      <img id="modalImage" class="modal-photo" src="" alt="Memory Photo" />
+      <h3 id="modalTitle">Memory Title</h3>
+      <p id="modalStory">Memory story goes here.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
